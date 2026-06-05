@@ -13,3 +13,7 @@ variable "location" {
 variable "acr_sku" {
   type = string
 }
+
+variable "aks_principal_id" {
+  type = string
+}

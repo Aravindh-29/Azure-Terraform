@@ -43,7 +43,7 @@ module "acr" {
   resource_group_name = var.resource_group_name
   location = var.location
   acr_sku = var.acr_sku
-
+  aks_principal_id = module.azurerm_kubernetes_cluster.aks_principal_id
   depends_on = [module.resource_group, module.networking, module.azurerm_kubernetes_cluster]
 }
 
